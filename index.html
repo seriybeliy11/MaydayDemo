@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рынок: Мирное соглашение на Украине 2026</title>
+    <meta name="description" content="Торговля исходами события: Мирное соглашение на Украине в 2026 году. Аналитика, графики и новости.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Рынок: Мирное соглашение на Украине 2026">
+    <meta property="og:description" content="Торговля исходами события: Мирное соглашение на Украине в 2026 году.">
+    
+    <!-- Twitter -->
+    <meta name="twitter:title" content="Рынок: Мирное соглашение на Украине 2026">
+    <meta name="twitter:description" content="Торговля исходами события: Мирное соглашение на Украине в 2026 году.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Libs -->
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.97/dist/umd/supabase.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+
+    <script>
+        const ChartJS = window.Chart;
+    </script>
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-blue: #3b82f6;
+            --tremor-bg: #F9FAFB;
+        }
+    }
+
+    @layer base {
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--tremor-bg);
+            color: #111827;
+        }
+    }
+
+    @layer components {
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent; 
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e5e7eb; 
+            border-radius: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #d1d5db; 
+        }
+        
+        /* Tremor-like Utilities */
+        .rounded-tremor-lg {
+            border-radius: 0.5rem;
+        }
+        .shadow-tremor-card {
+            box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+        }
+    }
+    </style>
+
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/utils.js"></script>
+    <script type="text/babel" src="components/Modals.js"></script>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/LeftColumn.js"></script>
+    <script type="text/babel" src="components/RightColumn.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
